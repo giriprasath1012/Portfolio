@@ -39,6 +39,14 @@
       "by": "Infosys Springboard",
       "meta": "Issued Nov 2024",
       "id": ""
+    },
+    {
+      "meta": "Issued Dec 2026",
+      "id": "https://www.credly.com/badges/b2633d39-20d8-427d-a1ed-7d96a1e75d2c",
+      "href": "certs/claude_certificate.pdf",
+      "name": "Claude Certified Developer – Foundation (CCDV-F)",
+      "by": "Anthropic",
+      "icon": "🤖"
     }
   ]
 }
